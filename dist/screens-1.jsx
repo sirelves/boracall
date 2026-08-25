@@ -488,7 +488,7 @@ function MicBars({ level, n = 14 }) {
 function SidebarIcon({ name }) {
   const map = {
     rooms: <path d="M3 10h10M3 5h10M3 15h7" stroke="currentColor" strokeWidth="1.4" strokeLinecap="square" fill="none"/>,
-    settings: <g fill="none" stroke="currentColor" strokeWidth="1.4"><circle cx="8" cy="8" r="2.5"/><path d="M8 1v2.2M8 12.8V15M1 8h2.2M12.8 8H15M3 3l1.6 1.6M11.4 11.4L13 13M3 13l1.6-1.6M11.4 4.6L13 3"/></g>,
+    settings: <g fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.2l.7 1.5 1.6-.3.9 1.4 1.4-.8.3 1.6 1.5.7-1.5.7-.3 1.6-1.4-.8-.9 1.4-1.6-.3L8 14.8l-.7-1.5-1.6.3-.9-1.4-1.4.8-.3-1.6L1.2 8.7l1.5-.7.3-1.6 1.4.8.9-1.4 1.6.3L8 1.2z"/></g>,
   };
   return (
     <svg className="ws-icon" viewBox="0 0 16 16" aria-hidden="true">
